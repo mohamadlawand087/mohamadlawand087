@@ -17,11 +17,11 @@ I create tech content related to DotNet, Azure and Angular. You can subscribe to
 📺 Latest Youtube
 
 <!-- YOUTUBE-VIDEOS-LIST:START -->
+- [Your .NET Pipeline Is Probably Broken](https://www.youtube.com/shorts/4Hu-FMPsq0M)
 - [My AI Agent Asks Permission First](https://www.youtube.com/shorts/xUqP3EvPlWw)
 - [AI Agents in C# That Actually DO Things: Function Calling + Human Approval](https://www.youtube.com/watch?v=kMp7mpptbsA)
 - [For Chat Client to AI Agent: .NET AI App, Step by Step](https://www.youtube.com/watch?v=Wwe7Z8H1hu8)
 - [GitHub Actions for .NET: Build → Test → Publish in ONE ci.yml](https://www.youtube.com/watch?v=DxoetYt8Bc8)
-- [SignalR in .NET: Real-Time Notifications That Actually Scale](https://www.youtube.com/watch?v=I1UiTDBkXUQ)
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 
 🔗 [Visit my channel for more videos](https://www.youtube.com/c/mohamadlawand)
